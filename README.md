@@ -65,7 +65,7 @@ I also contribute to [**t₀**](https://github.com/tzero-lab), an independent in
 
 <p align="center">
   <img height="165" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=bvasquezp&show_icons=true&hide_border=true&hide_rank=true&bg_color=0B1220&title_color=2DD4BF&icon_color=F59E0B&text_color=CBD5E1&hide=issues,stars">
-  <img height="165" alt="Lenguajes más usados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bvasquezp&layout=compact&hide_border=true&bg_color=0B1220&title_color=2DD4BF&text_color=CBD5E1&langs_count=8&hide=jupyter%20notebook,tex,html">
+  <img height="165" alt="Lenguajes más usados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bvasquezp&layout=compact&hide_border=true&bg_color=0B1220&title_color=2DD4BF&text_color=CBD5E1&langs_count=8&hide=jupyter%20notebook">
 </p>
 
 ---
