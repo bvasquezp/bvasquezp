@@ -7,8 +7,8 @@ I build models that sit between chemistry and code: QSAR classifiers for drug pe
 - Chemical Engineer and Licentiate in Chemical Engineering Sciences, Universidad Tecnológica Metropolitana (UTEM)
 - Thesis: robust, interpretable QSAR models for passive intestinal permeability in PAMPA assays
 - Poster presented at *Congreso Vive la Investigación* UTEM 2026
-- Founder of **AtomForge**, a computational platform for designing and validating porous materials
-- Starting doctoral research
+- Founder of **AtomForge**, a computational platform for designing and validating porous materials; its first application is boron removal from water
+- Doctoral researcher, *Informática Aplicada a Salud y Medio Ambiente* (DIASMA), UTEM — computational and quantum chemistry, and the topology of porous materials
 
 **Tools:** Python · PyTorch · scikit-learn · RDKit · pandas
 
@@ -24,8 +24,7 @@ I build models that sit between chemistry and code: QSAR classifiers for drug pe
 
 I also contribute to [**t₀**](https://github.com/tzero-lab), an independent initiative that rebuilds scientific models from first principles.
 
-<!-- Añade tus enlaces reales aquí y borra esta línea -->
-<!-- 📫 correo@ejemplo.cl · [LinkedIn](...) · [ORCID](...) -->
+📫 [bvasquezp@utem.cl](mailto:bvasquezp@utem.cl)
 
 ---
 
@@ -41,8 +40,8 @@ Construyo modelos que viven entre la química y el código: clasificadores QSAR 
 - Ingeniero en Química y Licenciado en Ciencias de la Ingeniería Química, Universidad Tecnológica Metropolitana (UTEM)
 - Tesis: modelos QSAR robustos e interpretables para la predicción de la permeabilidad intestinal pasiva en PAMPA
 - Póster presentado en el *Congreso Vive la Investigación* UTEM 2026
-- Fundador de **AtomForge**, plataforma computacional para diseñar y validar materiales porosos
-- Iniciando investigación doctoral
+- Fundador de **AtomForge**, plataforma computacional para diseñar y validar materiales porosos; su primera aplicación es la remoción de boro en agua
+- Investigación doctoral en *Informática Aplicada a Salud y Medio Ambiente* (DIASMA), UTEM — química computacional y cuántica, y topología de materiales porosos
 
 **Herramientas:** Python · PyTorch · scikit-learn · RDKit · pandas
 
@@ -57,5 +56,7 @@ Construyo modelos que viven entre la química y el código: clasificadores QSAR 
 | [**quant-validation-pipeline**](https://github.com/bvasquezp/quant-validation-pipeline) | Pipeline de validación de estrategias cuantitativas: validación cruzada purgada, diferenciación fraccional, PSR/DSR y bootstrap consciente de selección. |
 
 También colaboro en [**t₀**](https://github.com/tzero-lab), una iniciativa independiente que reconstruye modelos científicos desde primeros principios.
+
+📫 [bvasquezp@utem.cl](mailto:bvasquezp@utem.cl)
 
 </details>
